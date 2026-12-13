@@ -5,6 +5,10 @@
   "scope": "Public prototype source, synthetic tests and architecture assets. Runtime research data and private application material excluded.",
   "files": [
     {
+      "path": ".github/workflows/offline-checks.yml",
+      "sha256": "ee0e8c60280bb9a6ed65d62f2d1a98ae6dc13680dc80e1b9cd2412fb305e5326"
+    },
+    {
       "path": ".gitignore",
       "sha256": "645fc6c51c24da0394e51c980b6f73c52e82d1b481a653d0913aa49502dea26a"
     },
@@ -22,7 +26,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "121d6274d74043edb5c8e88f681ec4c93b9093646ea93b499fa28f0508772ead"
+      "sha256": "821210c3a0e5bebc5dbd2661d28fd640a4de8f79330f5c096c0731e2bc5804d5"
     },
     {
       "path": "docs/architecture/architecture.md",
@@ -66,7 +70,7 @@
     },
     {
       "path": "docs/validation-notes.md",
-      "sha256": "1820f270a0b2cfadc805d9340be423fe8cc068437adf30362d94a00e72264e6d"
+      "sha256": "d0a02c092df53bba2a3c67eed8bd13cfc9d836219705bec7c47f3d1a305b4eb7"
     },
     {
       "path": "examples/synthetic/catalog-capture.txt",
@@ -75,6 +79,10 @@
     {
       "path": "examples/synthetic/claims.json",
       "sha256": "f3aacfa3f6add57c53504ee2f0d97b14cb5bdfe25ec3433ad123ab679ab6646e"
+    },
+    {
+      "path": "examples/synthetic/demo.sh",
+      "sha256": "a6d5905c1eafc8005f34716406845215089966f91237faf39a9539312e62cfbb"
     },
     {
       "path": "examples/synthetic/report.md",
