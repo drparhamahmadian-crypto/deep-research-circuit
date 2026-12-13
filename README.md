@@ -38,17 +38,21 @@ The included procedures cover scientific evidence, software and developer tools,
 
 Read the [research skill](skills/deep-research-circuit/SKILL.md) for the procedure and its subject guides.
 
-## Try it
+## Run the offline demo
 
-The checker uses Python's standard library. From the repository directory:
+From a checkout or unpacked source archive, run this with Python 3.9 or later:
 
 ```sh
-python3 skills/deep-research-circuit/scripts/validate_claims.py check examples/synthetic/claims.json --review examples/synthetic/review.synthetic.json
-python3 skills/deep-research-circuit/scripts/validate_claims.py render examples/synthetic/claims.json --review examples/synthetic/review.synthetic.json
-python3 -m unittest discover -s tests
+sh examples/synthetic/demo.sh
 ```
 
-The example uses fictional evidence and a synthetic review record. It demonstrates the file format and check/render process. The recorded package run passed 59 tests on Python 3.15.2.
+The script checks one fictional claim against its saved source and review records, then prints the rendered example. It uses only Python's standard library and needs no API key, network access or host hooks. The review record is a fixture: a passing result verifies the record bindings, not whether a real claim is true.
+
+To run the full offline suite:
+
+```sh
+python3 -B -m unittest discover -s tests
+```
 
 ## Optional completion control
 
@@ -56,7 +60,7 @@ The default plugin manifest provides the skill and helpers. To use Codex hooks, 
 
 An active guard recognises a prompt beginning with `$deep-research-circuit`, `Use Deep Research Circuit` or `Run Deep Research Circuit`. Use `/drc end` to end an active guard. It retains research files under `<cwd>/research-workspaces/` and state under the host's `PLUGIN_DATA`; use a separate study directory.
 
-The [validation notes](docs/validation-notes.md) describe the checker contract, host coverage and current test scope. A [proposed CI workflow](docs/ci/offline-checks.yml) is included for future activation.
+The [validation notes](docs/validation-notes.md) describe the checker contract, host coverage and current test scope. The [offline checks workflow](.github/workflows/offline-checks.yml) runs the suite and demo on GitHub Actions.
 
 ## Licence and provenance
 

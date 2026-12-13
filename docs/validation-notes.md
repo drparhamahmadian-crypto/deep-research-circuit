@@ -20,7 +20,7 @@ Research evidence and work products remain under `<cwd>/research-workspaces/` af
 
 The current package receipt records 59 offline tests on Python 3.15.2. Tests use synthetic records, simulated callbacks and temporary state. The synthetic example's review is a fixture, not an independent semantic assessment. Earlier live development cases have separate records and versions, described in [development-evaluation.md](development-evaluation.md).
 
-The runtime requires Python 3.9 or later; Python 3.9 itself has not been tested in the recorded package run. The proposed CI workflow is inactive because the publishing authorisation lacks GitHub's workflow scope. There is no hosted CI result for this repository yet.
+The runtime requires Python 3.9 or later. The November package receipt records a local run, not hosted CI. See the [offline checks workflow](https://github.com/drparhamahmadian-crypto/deep-research-circuit/actions/workflows/offline-checks.yml) for the current hosted results.
 
 The published records do not provide a controlled estimate of comparative research accuracy, token savings or API cost. The workflow's targeted search, evidence reuse and lead accounting describe how effort is managed. They are distinct from a measured savings percentage.
 
