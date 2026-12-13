@@ -6,7 +6,7 @@
   "files": [
     {
       "path": ".github/workflows/offline-checks.yml",
-      "sha256": "b61429c2756166544820f15ddd52a7937457cd5dea8bbd4088effc86693f2668"
+      "sha256": "de30b9d15f1efde07d136578b85ab07b12ce94de98a5a3559e474ce4c806fc40"
     },
     {
       "path": ".gitignore",
