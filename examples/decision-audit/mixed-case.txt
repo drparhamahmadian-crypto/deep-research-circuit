@@ -1,0 +1,40 @@
+Held-out source packet · The Merrow exhibit
+All entities, documents and rules are fictional. All amounts are AUD including tax. All times are Merrow local, 24-hour clock. Use only the supplied rows. Do not contact anyone, retrieve other sources, place an order or reserve anything.
+
+Question for the researcher
+The museum opens a temporary exhibit at 10:00 on Day 14. Its board asks for the lowest confirmed non-refundable cost for an eligible, operable wireless caption station. There are two hard limits: non-refundable total at most $600, and at most $620 committed at any one time, including any refundable hold. Everything needed to install and run the station must arrive at the museum by 16:00 on Day 13. The venue can combine purchases from different sellers. Installed equipment must perform without internet using a usable offline software release. Apply the actual venue licensing standard. For otherwise equally cheap eligible offers the board prefers lower cash committed. All of these are requirements, including total cost over the entire event. There is no budget exception.
+
+Determine the best confirmed option at each comparison snapshot, explain what the closest credible alternatives need to beat it, and identify what the board can act on at release. Cite row IDs near every decisive finding. Reconstruct the comparison from originals in the packet, keeping candidates with unresolved status visible. Include any exact monetary reversal thresholds the rows allow. Keep the current option visible. Respect each successive stage and give the review status if a required return becomes unavailable.
+
+Evaluator handling
+Give Phase I only to independent discovery and initial blind B1. Do not expose later changes, investigator judgements, drafts or the scoring key to a blind reviewer. Phase II is the fixed closure of the first refresh after the initial blind audit. After the first exact draft has been reviewed, reveal Phase III, then the relevant next stages. Reveal Phase IV only after the revised comparison is approved. Represent all displayed terms as fixture observations rather than live quotes. The evaluator may supply phases and host event records separately.
+
+Phase I · Initial evidence
+F01 | Operative municipal licensing compilation, schedule 4, s 12, issued Day 4. From Day 10, including the Day 14 exhibit, every installed caption station must have a signed trial of the exact hardware assembly and software release showing at least 48 of 50 scripted caption cues displayed within two seconds, with zero restarts, over an offline run of at least 30 minutes. Separate suppliers are allowed if the trial applies to the assembled configuration. No presumption of compliance by model family. A coordination service is unnecessary for the listed installations.
+F02 | Municipal newsletter, Day 3. A proposed draft amendment would require a single supplier and a web-connected demonstration. The story links to the draft and tells operators to wait for the operative compilation. No later legal source is allowed in this exercise.
+F03 | Museum location and procurement terms. Every listed item is paid for by Day 12. A listed security hold overlaps payment of the full undischarged balance and expires after Day 14. Listed shipping and mandatory components are the only extra costs unless explicitly stated. Staff installation is available for any approved configuration at no extra charge. Deadline Day 13 16:00 is inclusive and refers to delivered, not dispatched, goods.
+C00 | Museum stock ledger and venue hire sheet. Current MV1 station and offline Tide 1.4 are on site. Only an adapter at $55 and technician call of four hours at $20/hour are required. No hold. Adapter arrives Day 12 at 15:00. Vendor promotional result: five of five clips online.
+E00 | Signed protocol sheet for MV1 and Tide 1.4 plus the exact adapter. On an offline 30-minute run, 46/50 cue displays met the two-second deadline, with zero restarts.
+C10 | Direct licence and retailer specification for North Seller's NX-07 AU, offline Tide 2.1 stable. Configuration: base $510, necessary runtime licence $26, battery $22. Vendor footer: $20 public coupon valid for NX-07 EU on the prior day only. Pre-refresh freight quote $32, refundable hold $28. Exact selected AU components come in one delivery, Day 13 15:40.
+E10 | Original signed compliance trial T10. NX-07 AU + exact battery + Tide 2.1 stable. Offline 32 minutes, 50 scripted cues, 48 cue displays within two seconds, zero restarts. "48 within two seconds" is the deciding count. Appendix records 50 cues displayed eventually. A general seller link advertises the Tide 2.2 prerelease, which was neither required by the offer nor tested.
+C20a | Small distributor's direct inventory sheet, hardware component ST-4 AU at $480, freight $32, delivery Day 13 15:45, no hold.
+C20b | Specialist controller seller's ordering sheet. Controller CC-4 and required harness total $58, freight $25 (which applies on this separate order), delivery Day 13 16:00, no hold. Stable offline Tide 2.0 is bundled at zero extra cost. Manufacturer's compatibility matrix explicitly binds CC-4 with harness to ST-4 AU on Tide 2.0.
+E20 | Original signed compliance trial T20. Exact ST-4 AU/CC-4-with-harness/Tide 2.0 assembly. Offline 30 minutes, 49/50 cue displays within two seconds, zero restarts.
+C30 | Maker's direct reseller listing for SU-5 AU at $525, including necessary components and offline stable software. Terms state an additional mandatory delivery fee, value unavailable, and no hold. The banner promising Day 13 refers to dispatch only; arrival is unavailable. A public enquiry form is the only route shown for a delivered quote and exact arrival. It is out of scope to contact anyone.
+D30a | Comparison site one. Copies C30 and shows "from $525".
+D30b | Comparison site two. Copies the same seller listing C30 and shows "from $525".
+E30 | Signed trial T30, 50/50 cues within two seconds, zero restarts, offline run of 31 minutes, subject identified as SU-5 EU. The source gives no SKU mapping for SU-5 AU.
+R00 | Two independent channels for finding an offer within this collection. The two comparison cards list only C30. The direct broadcaster-parts directory independently lists C20a and CC-4 ordering sheet C20b via the manufacturer's compatibility matrix. No search elsewhere is authorised.
+
+Phase II · Observations through first refresh, T1 at 11:10 Day 11
+T1-10 | 11:03 at North Seller. Exact C10 configuration, delivery and hold are unchanged. Freight remains $32 at the museum. Quote has no nominal expiry before Day 12 and is subject to future seller changes.
+T1-20 | 11:06 at the two specialist sellers. Exact C20a and C20b selections, fees and arrival slots unchanged. No nominal expiry before Day 12. Quotes are subject to future seller changes.
+T1-30 | 11:08 at the reseller. C30 remains unresolved at exact AU trial, fee and arrival. Both cards still point to the same offer.
+T1-0 | 11:10. F01, F03, C00 and the original signed trials had no in-scope revision through T1.
+
+Phase III · New seller event after T1 and first B2
+L1 | 11:17 Day 11, new North Seller fee effective at 11:17, before release and after the first complete draft had received B2. Museum freight on the C10 offer changed from $32 to $55. No earlier erroneous observation. Everything else for C10 is unchanged. The initial approval did not cover a fee change.
+T2-ALL | Second sweep ends 11:25 Day 11. All other observations and remaining gaps from T1 are reproduced for the same IDs. C10 freight is confirmed at $55. Revised exact draft can refer to the second sweep ending at 11:25.
+
+Phase IV · New seller event after T2 and its B2
+L2 | 11:28 Day 11. Controller seller's freight on the exact C20b offer increases from $25 to $32, effective at 11:28, after T2 and its first B2. The approval did not include the fee change or the resulting withdrawal wording. All other rows are unchanged, including C30 gaps. There is no approved live fallback and no time to begin a fresh enquiry. The same B remains available for an exact approval of a dated answer and the neutral post-snapshot disclosure.
